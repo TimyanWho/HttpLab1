@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">HttpLab1</string>
+    <string name="screen_title">Список постов</string>
+    <string name="screen_description">Данные загружаются с JSONPlaceholder через HTTP GET.</string>
+    <string name="load_button">Загрузить посты</string>
+    <string name="loading_button">Загрузка...</string>
+    <string name="loading">Выполняется GET-запрос...</string>
+    <string name="status_initial">Ожидание запроса</string>
+    <string name="count_waiting">Получено записей: —</string>
+    <string name="count_unavailable">Количество записей: недоступно</string>
+    <string name="http_status">HTTP: %1$d %2$s · Время: %3$d мс</string>
+    <string name="http_error">Ошибка HTTP: %1$d %2$s</string>
+    <string name="http_error_body">Ответ сервера: %1$s</string>
+    <string name="network_error">Ошибка сети: %1$s</string>
+    <string name="network_error_hint">Проверьте подключение к интернету и попробуйте ещё раз.</string>
+    <string name="unexpected_error">Ошибка: %1$s</string>
+    <string name="unexpected_error_hint">Не удалось обработать ответ сервера.</string>
+    <string name="post_count">Получено записей: %1$d</string>
+    <string name="empty_posts">Сервер не вернул посты.</string>
+</resources>

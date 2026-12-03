@@ -1,0 +1,7 @@
+<resources>
+    <color name="http_primary">#315B85</color>
+    <color name="http_surface">#FFFFFF</color>
+    <color name="http_surface_variant">#EEF3F8</color>
+    <color name="http_on_surface">#17212B</color>
+    <color name="http_on_surface_variant">#536273</color>
+</resources>

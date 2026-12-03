@@ -1,0 +1,13 @@
+<resources>
+    <style name="Theme.HttpLab1" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/http_primary</item>
+        <item name="colorPrimaryDark">@color/http_primary</item>
+        <item name="colorAccent">@color/http_primary</item>
+        <item name="android:colorAccent">@color/http_primary</item>
+        <item name="android:colorBackground">@color/http_surface</item>
+        <item name="android:statusBarColor">@color/http_surface</item>
+        <item name="android:navigationBarColor">@color/http_surface</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+</resources>
